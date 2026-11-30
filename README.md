@@ -105,6 +105,8 @@ Keep fingers clear of the neck joint while the servos move. Do not leave the Li-
 
 [Bill of Material (web page)](https://toolknox.github.io/hawkridge-stack-chan-sg90-m5stack-core2-robot/bill-of-material.html): open in the browser and click straight through to each part.
 
+More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=stack-chan-sg90-m5stack-core2-robot)
+
 [Bill of Material (PDF)](docs/Stack-chan%20SG90%20Core2%20Robot%20-%20Bill%20of%20Material.pdf): every part to buy, with shop links.
 
 ## Documentation download
